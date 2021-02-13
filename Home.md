@@ -1,6 +1,7 @@
 Welcome to the meetup-notes wiki!
 
-new 20210212: [[Upcoming events|Upcoming events]] and [[Backlog|Backlog]]
+* new 20210212: [[Upcoming events|Upcoming events]] and [[Backlog|Backlog]]
+* new 20210213: [Emacs SF Blog](https://emacs-sf.github.io/)
 
-also, feel free to discuss this meetup group, its repository(ies), and the wiki 
+also, feel free to discuss this meetup group, its repositories, and the wiki 
 in the new [[Discussions|https://github.com/Emacs-SF/meetup-notes/discussions]] tab.
