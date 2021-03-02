@@ -77,3 +77,8 @@
 ** TRAMP
 ** Buffer management
 - iBuffer
+* Retro Emacs
+** TECO
+- demonstrate how Emacs was implemented on top
+** Live demo of Twenex Emacs
+** Gosling Emacs
