@@ -16,6 +16,7 @@
 *** Working with collections
 **** maps in elisp
 **** dash.el
+
 ** Desktop Notifications
 ** Completion frameworks
 *** Ivy
@@ -84,3 +85,15 @@
 - demonstrate how Emacs was implemented on top
 ** Live demo of Twenex Emacs
 ** Gosling Emacs
+** Misc
+*** 3D Printing (openscad)
+*** Electronic circuits (circuitkz)
+*** BART arrivals/departures (bart-mode)
+*** System Monitoring (symon) e.g. Laptop Battery
+*** Weather reports (wttrin-mode) 
+broken due to popularity i.e., overloaded servers
+*** Games and diversions
+**** Towers of Hanoi
+**** Doctor (Rogerian psychotherapist)
+**** many others...
+**** M-x Butterfly 
