@@ -1,5 +1,6 @@
 Welcome to the meetup-notes wiki!
 
+* coming soon: new/recent demo videos to be posted to YouTube (with subtitles)
 * updated 20210319: [[Upcoming events|Upcoming events]] and [[Backlog|Backlog]]
 * new 20210213: [Emacs SF Blog](https://emacs-sf.github.io/)
 
