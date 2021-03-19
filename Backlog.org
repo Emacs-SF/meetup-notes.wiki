@@ -97,3 +97,12 @@ broken due to popularity i.e., overloaded servers
 **** Doctor (Rogerian psychotherapist)
 **** many others...
 **** M-x Butterfly 
+** Documentation
+*** Blogs
+*** Books
+*** Help
+*** Info
+*** Source
+*** Tutorials
+*** Videos
+*** Wikis
