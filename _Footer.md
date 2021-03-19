@@ -1,1 +1,1 @@
-[blog](https://emacs-sf.github.io/) | [meeting notes](https://github.com/Emacs-SF/meetup-notes) | [meetup.com](https://www.meetup.com/Emacs-SF/) | [videos](https://www.youtube.com/channel/UCFk8kgNu_bqsRZewxMGqkzQ) 
+[blog](https://emacs-sf.github.io/) | [discussions](https://github.com/Emacs-SF/meetup-notes/discussions) | [meeting notes](https://github.com/Emacs-SF/meetup-notes) | [meetup.com](https://www.meetup.com/Emacs-SF/) | [videos](https://www.youtube.com/channel/UCFk8kgNu_bqsRZewxMGqkzQ) 
