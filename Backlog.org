@@ -1,6 +1,8 @@
 * Ideas for future discussions
 ** Emacs Lisp
+*** Data Types
 *** Edebug
+*** Idioms
 *** Profiling
 *** Test coverage
 *** Error Messages, Flycheck, etc.
